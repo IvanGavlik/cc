@@ -13,7 +13,8 @@ tasks (not solution)
 * Schema / Mall
 
 ## TODO clacisifaction
-* stao d defrecord
+* stao d defrecord (take a look into md and clj)
+* https://chatgpt.com/g/g-p-6a959434a5c08191841ca47e8427c3fd-clojure/c/6aba6fbf-d568-83ed-b96a-18c72d4c6ba4
 
 ## TODO learning
 * TODO taskovi
