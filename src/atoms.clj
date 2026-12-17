@@ -20,12 +20,14 @@
              (println "Change from" old-state "to " new-state)))
 
 (comment
+ (+ 1 2 3)
   (swap! my-counter inc)
   (swap! my-counter dec)
   (reset! my-counter 100))
 
 
-; Shopping Cart
+
+                                        ; Shopping Cart
 (defn add-to [cart item]
   (swap! cart conj item))
 
@@ -445,12 +447,12 @@
   (+ a b))
 
 (defn process [x]
-  (let [(doubled) (* x 2)
+  (let [doubled (* x 2)
         squared (* x x)]
     (+ doubled squared)))
 
 (map inc [1 2 3 4 5])
 
-(-> {:a 1:b 2}
+(-> {:a 1 :b 2}
     (assoc :c 3)
     (dissoc :a))
